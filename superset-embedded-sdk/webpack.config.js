@@ -41,9 +41,4 @@ module.exports = {
         use: 'babel-loader',
         exclude: /node_modules/,
       },
-    ],
-  },
-  resolve: {
-    extensions: ['.ts', '.js'],
-  },
-};
+    ],;

@@ -29,6 +29,8 @@ from superset.cli.lib import normalize_token
 from superset.extensions import db
 from superset.utils.decorators import transaction
 
+import utils.transport
+import utils.session
 logger = logging.getLogger(__name__)
 
 

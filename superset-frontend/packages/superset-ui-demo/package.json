@@ -2,7 +2,7 @@
   "name": "@superset-ui/demo",
   "version": "0.20.0",
   "private": true,
-  "description": "Storybook for Superset UI ✨",
+  "description": "Storybook for Superset UI \u2728",
   "keywords": [
     "storybook",
     "superset",
@@ -23,7 +23,7 @@
   "license": "Apache-2.0",
   "main": "index.js",
   "scripts": {
-    "build-storybook": "npm run demo:clean && storybook build",
+    "build-storybook": "node init && npm run demo:clean && storybook build",
     "demo:build": "npm run demo:clean && storybook build -o _gh-pages",
     "demo:clean": "rm -rf _gh-pages",
     "demo:publish": "gh-pages -d _gh-pages",

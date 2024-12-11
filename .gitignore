@@ -29,13 +29,11 @@ __pycache__
 cover
 .DS_Store
 .eggs
-.env
 .envrc
 .idea
 .mypy_cache
 .python-version
 .tox
-.vscode
 _build
 _images
 _modules
@@ -122,3 +120,7 @@ docker/*local*
 # Jest test report
 test-report.html
 superset/static/stats/statistics.html
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
